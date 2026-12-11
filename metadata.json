@@ -1,0 +1,6 @@
+{
+  "name": "DevDesk 3D — Interactive Developer Portfolio",
+  "description": "An interactive 3D developer desk portfolio blending retro amber warmth, neon accents, and dark cinematic storytelling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
